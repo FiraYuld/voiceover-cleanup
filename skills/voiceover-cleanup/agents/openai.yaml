@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voiceover Cleanup"
+  short_description: "Clean up a raw voice-over: noise, pauses, loudness"
+  default_prompt: "Use $voiceover-cleanup to clean up my raw voice-over."

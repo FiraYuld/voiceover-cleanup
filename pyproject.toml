@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceover-cleanup"
+description = "Local, CPU-only voice-over cleanup: noise, long pauses, breaths, loudness. CLI and AI agent skill."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "src/voiceover_cleanup/silero_vad.LICENSE"]
+authors = [{ name = "FiraYuld" }]
+keywords = ["voice-over", "noise-reduction", "silence-removal", "loudness", "agent-skill"]
+dynamic = ["version"]
+dependencies = [
+    "imageio-ffmpeg>=0.6",
+    "numpy>=2.3",
+    "onnxruntime>=1.23",
+    "pyloudnorm>=0.2",
+    "scipy>=1.16",
+    "soundfile>=0.13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/FiraYuld/voiceover-cleanup"
+
+[project.scripts]
+voiceover-cleanup = "voiceover_cleanup.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "voiceover_cleanup.__version__" }
+
+[tool.setuptools.package-data]
+voiceover_cleanup = ["silero_vad.onnx", "silero_vad.LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
