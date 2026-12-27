@@ -88,7 +88,8 @@ split very long recordings.
 ## Limitations
 
 - **Tested by ear only on Russian**, with one male and one female voice. Nothing in it is specific to
-  Russian, but other languages and voices are unproven. Reports are welcome.
+  Russian, but other languages and voices are unproven.
+  [Tell me how it worked on yours](https://github.com/FiraYuld/voiceover-cleanup/issues/new?template=voice-report.yml).
 - It is made for one speaker and steady noise such as a fan or hiss. Music, street noise and several
   speakers have not been tested.
 - The 135 Hz filter can thin out a very deep voice.
