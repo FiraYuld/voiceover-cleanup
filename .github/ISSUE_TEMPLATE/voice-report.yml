@@ -1,0 +1,41 @@
+name: How it worked on my voice
+description: Good or bad results on another language, voice or microphone
+labels: [voice report]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        So far the tool has been tested by ear only on Russian, with two voices. Every report helps.
+        English and Russian are both fine. Можно писать по-русски.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: input
+    id: voice
+    attributes:
+      label: Voice and recording conditions
+      placeholder: Female voice, USB microphone, quiet room with a fan
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: [dense, dense-gentle, dense-balanced, standard, no-cuts, trim-only]
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: How does the result sound?
+      description: Cut words, unnatural pauses, leftover noise, a thin voice, or simply "all good".
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report file
+      description: Optional. Paste or attach the `*-report.json`. It has file names but no folder paths.

@@ -1,0 +1,40 @@
+name: Something went wrong
+description: An error, a cut word, leftover noise or a damaged voice
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: English and Russian are both fine. Можно писать по-русски.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: If a word was cut or a pause was missed, give the time in the source recording.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and its output
+      description: Folder paths in the output can contain your user name. Remove them if you like.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report file
+      description: Paste or attach the `*-report.json` next to the result. It has file names but no folder paths.
+  - type: input
+    id: voice
+    attributes:
+      label: Language and voice
+      placeholder: English, low male voice, laptop microphone
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and version of the tool
+      description: "`voiceover-cleanup --version` prints the version."
+      placeholder: Windows 11, 0.1.0
+    validations:
+      required: true
