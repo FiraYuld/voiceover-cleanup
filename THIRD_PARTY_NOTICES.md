@@ -8,6 +8,10 @@ Source: https://github.com/snakers4/silero-vad
 
 SHA-256: `1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3`
 
+**Demo voice**, in `docs/demo.mp4`. An excerpt from a public-domain [LibriVox](https://librivox.org) recording:
+*The Daughter of the Commandant* by Alexander Pushkin, chapter 1, read by Kevin Davidson. The noise and the longer
+pauses were added for the demo. Source: https://archive.org/details/daughter_commandant_kd
+
 ## Installed as dependencies, not redistributed here
 
 | Component | License |

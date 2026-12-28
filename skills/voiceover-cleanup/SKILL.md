@@ -5,6 +5,9 @@ description: Cleans up a raw voice-over or other single-speaker recording locall
 
 # Voiceover Cleanup
 
+Turns a raw voice-over into one that is ready for a video editor: less steady noise, shorter pauses, even loudness,
+optional mouth click repair. Everything runs locally on the CPU, nothing is uploaded, and the source file is never changed.
+
 ## Before the first run
 
 Run `voiceover-cleanup --version`. If the command is missing, ask the user for permission to install it:
@@ -60,5 +63,5 @@ The `*-report.json` file next to the result lists the edits with their times in 
 Give the path of the result, the duration before and after, the loudness, the number of edits and any
 warnings. You checked numbers, not the sound, so say that you have not listened to it.
 
-The tool has only been tested by ear on Russian speech, with one male and one female voice. Mention this
+The tool has been tested by ear mostly on Russian speech, with one male and one female voice. Mention this
 when the recording is in another language or has music, several speakers or changing noise.
