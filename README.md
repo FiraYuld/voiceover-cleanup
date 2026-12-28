@@ -11,6 +11,9 @@ Use it from the command line, or install the included skill and ask Claude Code 
 
 ![The same recording before and after: pauses are shorter and the level is even](docs/before-after.png)
 
+**[▶ Hear it before and after](docs/demo.mp4)** (22-second video with sound).
+Noise and longer pauses were added to a public-domain reading, then it was cleaned with the default settings.
+
 I made it for my own YouTube videos and use it regularly.
 
 ## Quick start
@@ -94,11 +97,13 @@ split very long recordings.
 
 ## Limitations
 
-- **Tested by ear only on Russian**, with one male and one female voice. Nothing in it is specific to
-  Russian, but other languages and voices are unproven.
+- **Tested by ear mostly on Russian**, with one male and one female voice. In English, only the short demo above
+  has been checked. Nothing in it is specific to Russian, but other languages and voices are unproven.
   [Tell me how it worked on yours](https://github.com/FiraYuld/voiceover-cleanup/issues/new?template=voice-report.yml).
 - It is made for one speaker and steady noise such as a fan or hiss. Music, street noise and several
   speakers have not been tested.
+- Noise is reduced, not erased: by about 12 dB in the demo above. If the noise in your recording is already loud,
+  you will still hear some of it behind the voice.
 - The 135 Hz filter can thin out a very deep voice.
 - Breaths inside a phrase stay. Only sounds in the gaps between words are turned down.
 - Click repair is a signal filter, not a detector of mouth sounds. Listen to the result.
@@ -112,7 +117,8 @@ python -m venv .venv
 .venv/Scripts/python -m pytest
 ```
 
-The tests use generated speech-like sound, so the repository contains no recordings.
+The tests use generated speech-like sound, so they need no recordings. The only voice in the repository is the
+public-domain reading in the demo video.
 
 When you report a problem, attach the `*-report.json` file. It contains file names but no folder paths.
 

@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: >-
-        So far the tool has been tested by ear only on Russian, with two voices. Every report helps.
+        So far the tool has been tested by ear mostly on Russian, with two voices. Every report helps.
         English and Russian are both fine. Можно писать по-русски.
   - type: input
     id: language
