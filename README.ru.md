@@ -35,7 +35,13 @@ voiceover-cleanup process моя-запись.wav
 
 > Установи инструмент voiceover-cleanup и его скилл по README из https://github.com/FiraYuld/voiceover-cleanup
 
-Или вручную: поставь инструмент, как показано выше, и скопируй папку
+Или вручную: поставь инструмент, как показано выше, и добавь скилл через [skills.sh](https://skills.sh) (нужен Node.js):
+
+```
+npx skills add FiraYuld/voiceover-cleanup -g
+```
+
+С `-g` скилл работает во всех проектах, без него ставится только в текущий. Если Node.js нет, скопируй папку
 [`skills/voiceover-cleanup`](skills/voiceover-cleanup) в `~/.claude/skills/` для Claude Code или в `~/.agents/skills/`
 для Codex.
 

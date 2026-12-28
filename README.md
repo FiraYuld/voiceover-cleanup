@@ -36,8 +36,15 @@ Paste this into Claude Code or Codex:
 > Install the voiceover-cleanup tool and its skill by following the README at
 > https://github.com/FiraYuld/voiceover-cleanup
 
-Or do it by hand: install the tool as above, then copy the folder [`skills/voiceover-cleanup`](skills/voiceover-cleanup)
-into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex.
+Or do it by hand: install the tool as above, then add the skill with [skills.sh](https://skills.sh) (needs Node.js):
+
+```
+npx skills add FiraYuld/voiceover-cleanup -g
+```
+
+`-g` makes it available in all your projects; leave it out to install into the current one. Without Node.js, copy the
+folder [`skills/voiceover-cleanup`](skills/voiceover-cleanup) into `~/.claude/skills/` for Claude Code or
+`~/.agents/skills/` for Codex.
 
 After that, give the agent a recording and say what you want: "clean this up", "only remove the noise, keep
 the length", "get rid of the mouth clicks". The skill tells it which mode to pick, what to check and what to
